@@ -18,7 +18,7 @@ First what you have to do is to check how is yours load capacity of your plane -
 
 **Ingame description:**    
 `"Old WW2 250lb bomb used by Soviet bombers to destroy enemies of the Motherland."`
-* 250kg bomb - medium sized bomb used in medium bombers and some heavier dive bombers as well as in heavy bombers. Its one of most common bombs - usually 2 of them can kill 25t tank
+* 250kg bomb - medium sized bomb used in medium bombers and some heavier dive bombers as well as in heavy bombers. Its one of most common bombs because of its weight and damage.
 
 **Ingame description:**    
 `"Heavy WW2 500lb bomb widely used as a tank buster."`
