@@ -34,8 +34,8 @@ So far 1000kg bomb is delayed for next releases
 
 * Strategic Bomber
 
-Its usually the big 2 or 4 engine bomber. The best examples are planes like B-25, B-17 or Lancaster. Strategic Bombers usually have a high amount of load capacity and weight itself. However - because of that its not agile - you fly straight most of the time.
-Usually there are 3 weight class of that type of bomber - most of the time it depends on load capacity then weight itself:
+Its usually the big 2 or 4 engine bomber. The best examples are planes like B-25, B-17 or Lancaster. Strategic Bomber usually have a high amount of load capacity and weight itself. However - because of that its not agile - you fly straight most of the time.
+There are 3 weight class of that type of bomber - most of the time it depends on load capacity then weight itself:
 1. Heavy bomber - big 4 or more engine bomber with more than 5000kg load capacity
 2. Medium Bomber - most of the time 2 engine bomber with 1000-5000kg load capacity - its more agile than heavy
 3. Light bomber - 2 engine bomber with max 1000kg load capacity - usually agile like atacker
