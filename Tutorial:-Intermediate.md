@@ -36,8 +36,11 @@ So far 1000kg bomb is delayed for next releases
 
 Its usually the big 2 or 4 engine bomber. The best examples are planes like B-25, B-17 or Lancaster. Strategic Bomber usually have a high amount of load capacity and weight itself. However - because of that its not agile - you fly straight most of the time.
 There are 3 weight class of that type of bomber - most of the time it depends on load capacity then weight itself:
+
 1. Heavy bomber - big 4 or more engine bomber with more than 5000kg load capacity
+
 2. Medium Bomber - most of the time 2 engine bomber with 1000-5000kg load capacity - its more agile than heavy
+
 3. Light bomber - 2 engine bomber with max 1000kg load capacity - usually agile like atacker
 
 * Tactical Bomber/ Dive Bomber
@@ -48,6 +51,6 @@ Looks like the fighter but its much slower and heavier. Usually carry 1 - 3 bomb
 
 most of the time its just modified light/medium 2 engine strategic bomber (for example bristol beaufighter or some B-25 versions) and other 2 engine planes (messershmit bf-110 etc) Very similar class as tactical bomber - but its main weapon are cannons or machineguns. some of them can mount even 75mm howitzers. that plane types mostly use small 50kg or 100kg bombs. The difference vs light bomber is that bombers dont have mguns/ACs controlled by pilot
 
-*Fighters
+* Fighters
 
-main purpose is to intercept enemy planes - if you want to put bomb put small one (like 100kg) - you dont need them in dogfight
+main purpose is to intercept enemy planes - if you want to put bomb, put small one (like 100kg) - you dont need them in dogfight
