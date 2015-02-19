@@ -16,6 +16,17 @@ The choice boils down to two available ammo types:
 - HEAT
 - HE
 
+If you're already familiar with ACF's weaponry, this shouldn't be anything new to you. HE warheads will not penetrate any armour, but rather deal enormous splash damage over a large area. HEAT warheads on the other hand are used to penetrate armour, but barely deal any explosive damage, thus requiring a pin-point shot on vital vehicle components (such as the engine or ammo crates).
+
+It's best to try out both ammunition types on some practice targets to get a good idea of how different they are, and to decide which one you should pick.
+
+# Propellant / Length / HE filler #
+
+Once you chose an ammunition type for your missile, the next step is to fill it up with some powdered freedom and democracy, aka HE filler and propellant. These settings have a similar effect on your missile as on regular ACF shells, however with the key difference being that missiles keep accelerating after they've been fired. This is defined as the "burn time" of a missile, and gives you an idea of how long its rocket motor will last before extinguishing.
+
+# Propellant
+Burn time is proportional to the amount of propellant added to the missile. However, because every missile type comes with a different shape and mass, some will require far more propellant mass, but still have a shorter burn time. Or the opposite.
+
 
 
 
