@@ -28,9 +28,34 @@ Once you chose an ammunition type for your missile, the next step is to fill it 
 Burn time is proportional to the amount of propellant added to the missile. The more you add, the longer the missile will be able to fly. However, because every missile type comes with a different shape and mass, some will require far more propellant mass, but still have a shorter burn time. Or the opposite.
 
 ### Round length
-By increasing the round length, your missile can carry more propellant and HE filler. For optimal results, make sure the round length is set to maximum, as you would otherwise give away storage capacity (which could be used to deliver more freedom to your target).
+By increasing the round length, your missile can carry more propellant and HE filler. For optimal results, make sure the round length is set to maximum, as you would otherwise give away storage capacity (which could be used to deliver freedom over long distances, for example).
+
+### HE filler volume
+The core of the apple. This is what makes the difference between a gentle knock on the enemy tank's armour and a chirurgeon-level engine removal operation. Unless you're recruiting and want people to fire dummy missiles, you should add as much HE filler as you possibly can.
 
 
+# Guidance #
 
+Now we're getting to the really interesting bits. Guidance systems make the difference between a missile that will keep up with its target or just stubbornly fly forward. There are 4 different guidance systems:
+- Dumb
+- Radar
+- Wire
+- Laser
+
+Depending on what purpose a missile has, the list may contain a more restricted selection of guidance types. This is an expected behaviour, and is in place to prevent unrealistic use of otherwise appropriatedly sized missiles against the wrong target. You wouldn't fire a FIM-92 Stinger at a tank and expect anything major to happen. Neither would you try to hit a jet with a BGM-71E Air-to-surface missile.
+
+For more information on individual guidance systems, visit [this guide](https://github.com/Bubbus/ACF-Missiles/wiki/Library:-Guidance).
+
+# Fuse #
+
+The fuse of a missile is what determines when your missile should go boom. There are 4 fuse types available:
+- Contact
+- Optical
+- Radio
+- Timed
+
+Like with guidance systems, you need to have an idea on what kind of target you intend on fighting with these missiles. If your missile uses a radar guidance to track down aircraft, then it's a good idea to use the radio fuse. If it's unguided, the radio fuse will not work, and you should probably consider contact instead. Anti-armour missils generally use contact fuses, though timed can be a viable option to prevent overshooting.
+
+***
 
 Got all of that? Good, now go make some boomsticks!
