@@ -1,35 +1,36 @@
-# Free Falling Bombs
+# Free Falling Bombs #
 
-Bombs are free falling projectilles without porpellant and usually have higher HE-filler than missiles in same weight class. 
+Bombs are free falling projectilles without any propellant, instead gaining speed from its launch-vehicle and the force of gravity.  All the space usually reserved for propellant is free to be filled with explosives, making a more powerful weapon than missiles in same weight class. 
 
-Before we start - make sure what is the main purpose of vehicle you want to arm with that kind of weapon - most of the time we can found them in **strategic bombers, tactical bombers, attackers**, sometimes even in **helicopters**.
+Before we start - make sure that you know what the main purpose of your vehicle is - most of the time we can find them in **strategic bombers, tactical bombers and fighters**, and sometimes even in **helicopters**.
 
-## Weight problem and solutions
+## Weight problem and solutions ##
 
-Bombs are heavy - from 50kg to 1000kg - thats why you have to use them wisely.
-First what you have to do is to check how is yours load capacity of your plane - most of the time it depends how heavy is your baseplate. try to put bombs as close as possible to center of mass of your vehicle - there is no bomber IRL with 1000kg on wingtip, and there must be a reason:)
+Bombs are *heavy* - from 50kg to 1000kg. Their extreme weight limits their numbers, which is why you have to use them wisely.
+First what you have to do is to check what the load capacity of your plane is - most of the time it depends on the weight of your baseplate.  Try to put bomb racks as close as possible to the center of mass of your vehicle - there is no bomber in real life with 1000kg bombs on the wingtips, and there must be a reason :)
 
-## Vehicle types
+## Vehicle types ##
 
-* Strategic Bomber
+### Strategic Bomber ###
 
-Its usually the big 2 or 4 engine bomber. The best examples are planes like B-25, B-17 or Lancaster. Strategic Bomber usually have a high amount of load capacity and weight itself. However - because of that its not agile - you fly straight most of the time.
-There are 3 weight class of that type of bomber - most of the time it depends on load capacity then weight itself:
+Usually a big 2 or 4 engine bomber.  The best examples are planes like B-25, B-17 or Lancaster.  Strategic Bombers usually have a large load capacity along with a large base weight.  Due to the extreme weight its agility suffers, so you will be flying straight most of the time.
 
-1. Heavy bomber - big 4 or more engine bomber with more than 5000kg load capacity
+There are 3 weight classes of strategic bomber - most of the time it based on load capacity rather than its weight:
 
-2. Medium Bomber - most of the time 2 engine bomber with 1000-5000kg load capacity - its more agile than heavy
+1. **Heavy bomber** - Big 4+ engine bomber with more than 5000kg load capacity.
 
-3. Light bomber - 2 engine bomber with max 1000kg load capacity - usually agile like atacker
+2. **Medium Bomber** - Usually a two-engine bomber with 1000-5000kg load capacity - its more agile than heavy
 
-* Tactical Bomber/ Dive Bomber
+3. **Light bomber** - Two-engine bomber with a maximum of 1000kg load capacity - usually as agile as an fighter.
 
-Looks like the fighter but its much slower and heavier. Usually carry 1 - 3 bombs, some of them can carry even big 500kg bomb. Its good plane class if you looking for tank buster, but because of low speed - its easy target for AA Artillery.
+### Tactical Bomber / Dive Bomber ###
 
-* Atacker Plane/ Heavy fighter
+Looks like a fighter but much slower and heavier.  Usually carries 1-3 bombs, some of them even carrying a big 500kg bomb.  It's a good plane class if you're looking for a tank buster, but because of its low speed, it's an easy target for Anti-air artillery.
 
-most of the time its just modified light/medium 2 engine strategic bomber (for example bristol beaufighter or some B-25 versions) and other 2 engine planes (messershmit bf-110 etc) Very similar class as tactical bomber - but its main weapon are cannons or machineguns. some of them can mount even 75mm howitzers. that plane types mostly use small 50kg or 100kg bombs. The difference vs light bomber is that bombers dont have mguns/ACs controlled by pilot
+### Heavy Fighter ###
 
-* Fighters
+Most of the time it's just a modified light/medium two-engine strategic bomber (for example the Bristol Beaufighter or some B-25 versions) or other two-engine planes (Messerschmitt Bf-110 etc).  A very similar class to the tactical bomber, but its main weapon are usually cannons or machineguns - some of them even mount 75mm howitzers.  This plane-type mostly uses small 50kg or 100kg bombs as secondary armaments.  The difference vs a light bomber is that bombers don't have guns controlled by the pilot.
 
-main purpose is to intercept enemy planes - if you want to put bomb, put small one (like 100kg) - you dont need them in dogfight
+### Fighter ###
+
+Its main purpose is to intercept enemy planes - sometimes carries small bombs (like 100kg) if any at all.  A fighter typically doesn't carry bombs as they're ineffective air-to-air weapons and will explode if struck by gunfire during a dogfight.
