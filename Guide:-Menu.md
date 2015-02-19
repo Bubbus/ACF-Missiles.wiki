@@ -1,6 +1,6 @@
 # The menu #
 
-This guide will cover the different options and variables that will affect your missiles. As you'd expect, different kinds of missiles behave differently, based on their purpose (ASM, AAM, SAM), and their components (fuse, guidance, propellant, munitions type, etc).
+This guide will cover the different options and ammunition-related variables that will affect your missiles. As you'd expect, different kinds of missiles behave differently, based on their purpose (ASM, AAM, SAM), and their components (fuse, guidance, propellant, munitions type, etc).
 
 First of all, you need to know what type of missile you're looking for. If you're building an aircraft that should be able to shoot down other aircraft, then you should look for Air-to-air missiles (AAM). If your vehicle should be able to take out ground targets, use Air-to-surface missiles (ASM). Lastly, If you're making a ground vehicle that should be able to take out aircraft, use Surface-to-air missiles (SAM).
 
