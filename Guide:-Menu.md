@@ -24,7 +24,7 @@ It's best to try out both ammunition types on some practice targets to get a goo
 
 Once you chose an ammunition type for your missile, the next step is to fill it up with some powdered freedom and democracy, aka HE filler and propellant. These settings have a similar effect on your missile as on regular ACF shells, however with the key difference being that missiles keep accelerating after they've been fired. This is defined as the "burn time" of a missile, and gives you an idea of how long its rocket motor will last before extinguishing.
 
-# Propellant
+## Propellant
 Burn time is proportional to the amount of propellant added to the missile. However, because every missile type comes with a different shape and mass, some will require far more propellant mass, but still have a shorter burn time. Or the opposite.
 
 
