@@ -14,7 +14,7 @@ First what you have to do is to check how is yours load capacity of your plane -
 **Ingame description:**    
 `"Old WW2 100lb bomb - it's more like a sock with explosive material inside."`
 
-* 100kg bomb - small bomb mostly used in light strategic bombers, tactical bombers and atackers - best idea is to drop 2-3 bombs in same time. may be usefull in fights vs 10-15t vehicles
+* 100kg bomb - small bomb mostly used in light strategic bombers, tactical bombers and atackers. may be usefull in fights vs 10-15t vehicles
 
 **Ingame description:**    
 `"Old WW2 250lb bomb used by Soviet bombers to destroy enemies of the Motherland."`
