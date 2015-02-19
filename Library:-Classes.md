@@ -1,3 +1,5 @@
+#Bombs:
+
 ### Bomb types depending on weight:
 
 * 50kg Bomb - smallest bomb used by very first bomber planes - its usefull vs tanketes and armored cars up to 5t
@@ -20,3 +22,5 @@
 * 1000kg bomb - Biggest projectile in acf - explosion can be shown from far away, as well as explosion force - best weapon to kill 60t monsters. because of its size - its usually used in small numbers in biggest bombers
 
 So far 1000kg bomb is delayed for next releases
+
+#Missiles
