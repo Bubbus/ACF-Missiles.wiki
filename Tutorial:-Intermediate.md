@@ -21,7 +21,7 @@ There are 3 weight classes of strategic bomber - most of the time it based on lo
 
 2. **Medium Bomber** - Usually a two-engine bomber with 1000-5000kg load capacity - its more agile than heavy
 
-3. **Light bomber** - Two-engine bomber with a maximum of 1000kg load capacity - usually as agile as an fighter.
+3. **Light bomber** - One or Two-engine bomber with a maximum of 1000kg load capacity - usually as agile as an fighter.
 
 ### Tactical Bomber / Dive Bomber ###
 
