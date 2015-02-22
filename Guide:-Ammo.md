@@ -1,5 +1,7 @@
 # How to load racks: #
 
+This guide is focused on the process of attaching ammo to racks.  For more detailed info on the new ACF Menu features, see [the Menu Guide.](https://github.com/Bubbus/ACF-Missiles/wiki/Guide:-Menu)
+
 When it comes to loading ammo, racks are quite similar to guns.  However there are some differences between the two which may confuse beginners, hence this guide.
 
 ## Compatible racks ##
@@ -23,7 +25,7 @@ To begin creating a missile, select it from the ammo-menu drop-down list just li
 
 When editing the settings, pay particular attention to the amount of propellant you provide to the missile.  The amount of propellant you give to the missile dictates the length of time that the rocket burns for.  Adding more propellant will make your missile fly further and faster, and stay manouverable for longer.
 
-At the bottom of the ammo configuration menu, there are two new drop-down boxes.  These allow you to choose the guidance and fuse that your missile contains.  Some missiles have more options than others - see the Class Library for more information on these limitations.  Below, I have created a homing missile which will explode at least 300 inches away from its target.
+At the bottom of the ammo configuration menu, there are two new drop-down boxes.  These allow you to choose the guidance and fuse that your missile contains.  Some missiles have more options than others - see [the Class Library](https://github.com/Bubbus/ACF-Missiles/wiki/Library:-Classes) for more information on these limitations.  Below, I have created a homing missile which will explode at least 300 inches away from its target.
 
 ![Configuration will change based on the selected options.](https://dl.dropboxusercontent.com/u/902553/ShareX/2015-02/2015-02-22_12-55-31.png)
 
