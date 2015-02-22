@@ -19,7 +19,7 @@ NOTE: simple + basic explanation only, leave tactics etc for the tutorials.
 
 **[Making missiles](https://github.com/Bubbus/ACF-Missiles/wiki/Guide:-Menu)**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;how to use the new menu features.
 
-**[Guiding missiles](https://github.com/Bubbus/ACF-Missiles/wiki/Guide:-Menu)**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;how to use guidance & manual detonation.
+**[Guiding missiles](https://github.com/Bubbus/ACF-Missiles/wiki/Guide:-Guidance)**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;how to use guidance & manual detonation.
 
 
 ## Tutorials ##
