@@ -2,7 +2,7 @@
 
 ----
 
-##Is it normal that Radar guidance misses 90% of times... especially when too close or too far?
+##Is it normal that guidance misses 90% of times... especially when too close or too far?
 
 It is true that the guidance code of the missiles has trouble with fast-moving targets (~60 km/h and up), which comes down to how it calculates the point of impact. There is no real fix for this other than finding a completely different method of calculating the trajectory altogether.
 
