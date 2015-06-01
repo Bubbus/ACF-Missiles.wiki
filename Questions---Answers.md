@@ -18,7 +18,14 @@ Keep in mind that some missiles are best suited for long-range static targets (m
 
 ## XYZ should be buffed!
 
-As an example; the AGM-114 is designed to be more effective than the BGM-71E, but at the expense of agility. Range isn't much of an issue, as it's meant to be fired from aircraft. If you can't get enough range out of them, fly higher - these missiles cannot approach their target horizontally, and instead require altitude to glide towards the target.
+When balancing missiles, certain tradeoffs have to be made. It would be pretty pointless if missile X is better than missile Y in every way. Some of these trade-offs are done for the sake of balancing, while others are due to realism.
+
+As an example: the AGM-114 is designed to be more powerful than the BGM-71E, because it is a lot bigger, and thus carries a heavier HE payload. However, it does so at the expense of agility and motor length.
+
+Let's look at the ranges: The BGM-71E is designed to function as both a SAM, aswell as a SSM (surface to surface). In order to work in surface-to-surface operation, it needs to have more motor burntime to allow long horizontal trajectories.
+The AGM-114 on the other hand is designed as a SAM. If you can't get enough range out of them, fly higher - higher altitude means it can glide farther to reach the target.
+
+Of course, there are more factors than the ones listed above. This is especially true for any balancing done across multiple missile platforms, such as AAMs and FFARs. The previous example is meant to give you some insight on why some nerf/buff suggestions get accepted or denied, or why it takes time before we can get back to you.
 
 ----
 
