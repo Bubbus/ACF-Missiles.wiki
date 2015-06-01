@@ -18,7 +18,7 @@ The range of wire guidance is limited: the wire connection between the missile a
 ***
 
 ### Laser ###
-The missile detects a user-defined position in its viewcone and guides itself towards it. Unlike the wire guidance, this system does not require the rack to steer the missile.
+The missile receives a user-defined position and guides itself towards it. Unlike the wire guidance, this system does not require the rack to steer the missile.
 Laser guidance has no range limit, however, it can only steer if the target position is inside the missile's viewcone.
 
 **Ingame description:**    
