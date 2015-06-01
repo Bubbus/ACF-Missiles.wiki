@@ -9,8 +9,17 @@ Nothing to see here:  keeps the missile flying straight while the motor is runni
 ***
 
 ### Wire ###
-Receives a user-defined position from the rack, and steers towards that position as long as it's within the missile's view-cone.    
-The range of wire guidance is limited: the connection between the missile and the rack will break after 250 meters of separation.
+The rack receives a user-defined position, and steers the missile towards that position as long as it remains within the rack's viewcone.
+The range of wire guidance is limited: the wire connection between the missile and the rack will break after 250 meters of separation, causing the missile to become dumb.
+
+**Ingame description:**    
+`"This guidance package reads a target-position from the launcher and guides the munition towards it."`
+
+***
+
+### Laser ###
+The missile detects a user-defined position in its viewcone and guides itself towards it. Unlike the wire guidance, this system does not require the rack to steer the missile.
+Laser guidance has no range limit, however, it can only steer if the target position is inside the missile's viewcone.
 
 **Ingame description:**    
 `"This guidance package reads a target-position from the launcher and guides the munition towards it."`
