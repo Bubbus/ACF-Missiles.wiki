@@ -13,7 +13,7 @@ The rack receives a user-defined position, and steers the missile towards that p
 The range of wire guidance is limited: the wire connection between the missile and the rack will break after 250 meters of separation, causing the missile to become dumb.
 
 **Ingame description:**    
-`"This guidance package connects to the launcher, which reads a target-position and steers the munition towards it.."`
+`"This guidance package connects to the launcher, which reads a target-position and steers the munition towards it."`
 
 ***
 
