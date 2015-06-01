@@ -24,7 +24,7 @@ The missile receives a user-defined position and guides itself towards it. Unlik
 Laser guidance has no range limit, however, it can only steer if the target position is inside the missile's viewcone.
 
 **Ingame description:**    
-`"This guidance package detects a target-position infront of it, and guides the munition towards it."`
+`"This guidance package detects a target-position infront of itself, and guides the munition towards it."`
 
 ***
 
