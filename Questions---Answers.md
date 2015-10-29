@@ -16,7 +16,7 @@ Keep in mind that some missiles are best suited for long-range static targets (m
 
 #####EDIT (29.10.2015):
 I am currently testing a new approach to the guidance code, which may improve the missiles' accuracy. More information [here](https://github.com/Bubbus/ACF-Missiles/issues/73).
-- Cre8or
+~Cre8or
 
 
 ----
