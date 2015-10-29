@@ -2,6 +2,8 @@
 
 A guidance package is a component of each missile and makes the difference between a target-seeking and an unguided munition. There are different guidance classes, each affecting the missile's behaviour in a unique way.
 
+***
+
 ### Dumb ###
 Nothing to see here: keeps the missile flying straight while the motor is running and nothing else.
     
