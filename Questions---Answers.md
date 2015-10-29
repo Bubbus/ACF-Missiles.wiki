@@ -15,7 +15,8 @@ This is true for both moving and static targets, as they're the two "extremes" o
 Keep in mind that some missiles are best suited for long-range static targets (mostly SAMs), while others are designed for short-range fast-moving targets (AAMs). No missile is really suited for all scenarios, which is why you have to pick the right type for your requirements.
 
 #####EDIT (29.10.2015):
-I am currently testing a new approach to the guidance code, which may improve the missiles' accuracy. More information [here](https://github.com/Bubbus/ACF-Missiles/issues/73). -Cre8or
+I am currently testing a new approach to the guidance code, which may improve the missiles' accuracy. More information [here](https://github.com/Bubbus/ACF-Missiles/issues/73).
+- Cre8or
 
 
 ----
