@@ -19,7 +19,12 @@ There are 3 weight classes of strategic bomber - most of the time it based on lo
 
 1. **Heavy bomber** - Big 4+ engine bomber with more than 5000kg load capacity.
 
+*example*
+![](http://images.akamai.steamusercontent.com/ugc/396674774187184643/3485AFF2A33F0A24AECE1C909967D155345AA05E/)
+
 2. **Medium Bomber** - Usually a two-engine bomber with 1000-5000kg load capacity - its more agile than heavy
+
+*example*
 
 3. **Light bomber** - One or Two-engine bomber with a maximum of 1000kg load capacity - usually as agile as an fighter.
 
@@ -29,8 +34,10 @@ Looks like a fighter but much slower and heavier.  Usually carries 1-3 bombs, so
 
 ### Heavy Fighter ###
 
-Most of the time it's just a modified light/medium two-engine strategic bomber (for example the Bristol Beaufighter or some B-25 versions) or other two-engine planes (Messerschmitt Bf-110 etc).  A very similar class to the tactical bomber, but its main weapon are usually cannons or machineguns - some of them even mount 75mm howitzers.  This plane-type mostly uses small 50kg or 100kg bombs as secondary armaments.  The difference vs a light bomber is that bombers don't have guns controlled by the pilot.
+Most of the time it's just a modified light/medium two-engine strategic bomber (for example the Bristol Beaufighter or some B-25 versions) or other two-engine planes (Messerschmitt Bf-110 etc).  A very similar class to the tactical bomber, but its main weapon are usually cannons or machineguns - some of them even mount 75mm howitzers.  This plane-type mostly uses small 50kg or 100kg bombs as secondary armaments or unguided rockets and even ATGMs - sometimes it can carry anti air weapons for self defence. The difference vs a light bomber is that bombers don't have guns controlled by the pilot.
 
 ### Fighter ###
 
 Its main purpose is to intercept enemy planes - sometimes carries small bombs (like 100kg) if any at all.  A fighter typically doesn't carry bombs as they're ineffective air-to-air weapons and will explode if struck by gunfire during a dogfight.
+
+
