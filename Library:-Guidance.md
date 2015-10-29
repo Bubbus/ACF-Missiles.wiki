@@ -1,6 +1,8 @@
-# Guidance classes: #
+# Guidance Classes: #
 
 A guidance package is a component of each missile and makes the difference between a target-seeking and an unguided munition. There are different guidance classes, each affecting the missile's behaviour in a unique way.
+
+The following is a list of all available guidance packages.
 
 ***
 
