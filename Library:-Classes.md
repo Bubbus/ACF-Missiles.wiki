@@ -32,5 +32,15 @@ Big bomb used in heavy attackers and heavy bombers.  This bomb can easy kill a 4
 
 ***
 
-### *UPCOMING*: 1000kg bomb ###
+### 1000kg bomb ###
 The biggest projectile in ACF - its explosion can be felt from far away, and seen from further still.  The best weapon to kill 60-ton monsters.  Because of its size - its usually found used in small numbers in the biggest bombers.
+its so powerfull that even some people want it to be removed
+
+**Ingame description:**    
+`"2000lb bomb, perfect weapon for people who cry that there is no nuke here."`
+
+#Missiles:#
+
+##Air to Air Missile (AAM)##
+
+###AIM-9###
