@@ -12,8 +12,6 @@ Both the wire and laser package use world coordinates for the position, however 
 
 Also, keep in mind that with the wire guidance, the missile must be within the rack's field of view, otherwise the guidance will break. With the laser guidance, the target position must be within the missile's field of view.
 
-When using these packages, the `Target Ent` entity input is ignored. You do not need to wire it up.
-
 ***
 
 ### Radar Guidance
@@ -22,8 +20,6 @@ This package requires you to wire the `Target Ent` entity input to a valid entit
 As with the above guidances, make sure you're locking onto the right target before firing, or you could find yourself blowing your own aircraft up by accident!
 
 Remember that the target must be within the rack's field of view upon firing. Afterwards, the missile takes over, and must have the target in its own field of view.
-
-When using this package, the `Target Pos` vector input is ignored. You do not need to wire it up.
 
 ***
 
